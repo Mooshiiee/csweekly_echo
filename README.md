@@ -6,7 +6,7 @@ A website for hosting weekly coding problems for SCSU Computer Science Club.
 
 - Weekly updated coding problems
 - Clean, responsive UI powered by TailwindCSS and HyperUI
-- Beatifully simple and lightweight Go backend using Echo framework
+- Beautifully simple and lightweight Go backend using Echo framework
 - Cloud-based SQLite database with Turso
 - Deployed on Digital Ocean App Engine
 - Post submission form protected by secret password configured through environement variable
